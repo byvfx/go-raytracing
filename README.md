@@ -337,4 +337,4 @@ When profiling is enabled, the following statistics are tracked:
 
 ## License
 
-Educational purposes, following public domain tutorial series.
+[MIT](LICENSE). The renderer follows Peter Shirley's public *Ray Tracing in One Weekend* series.
